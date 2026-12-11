@@ -35,4 +35,4 @@ Auf der Website mit einer eigenen Adresse eintragen → Mail kommt → Link klic
 2. `testeEroeffnungsmail` ausführen, die Mail kommt an das eigene Konto.
 3. `sendeEroeffnungsmail` ausführen. Bei privatem Google-Konto ca. 100 Mails pro Tag: dann an den Folgetagen erneut ausführen, bereits Versendete werden übersprungen. Deshalb rechtzeitig vor dem Eröffnungstag anfangen.
 4. An der Theke: Mail mit Code zeigen lassen = eine Kugel gratis. Wer will, hakt den Code in der Tabelle ab.
-5. Website zurückstellen: In `index.html` und `eisdiele-kreuzberg/index.html` `SAISONPAUSE = false`, die Winterpause-Section wieder durch die Öffnungszeiten ersetzen (Stand aus Commit 37e9623) und das JSON-LD `openingHoursSpecification` auf die neuen Zeiten setzen.
+5. Website umstellen: Termin und Zeiten mit `node tools/saison-setzen.js eroeffnung JJJJ-MM-TT HH:MM HH:MM` eintragen (im Repo-Ordner), committen, pushen. Die Seite zeigt den Termin sofort als Ankündigung und schaltet am Eröffnungstag von allein auf Öffnungszeiten und Live-Status um. Details stehen oben in `saison.js`. Danach das Google-Unternehmensprofil (Google Maps) auf dieselben Zeiten stellen.
